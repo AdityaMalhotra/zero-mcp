@@ -36,5 +36,8 @@ out/
 ### VS Code ###
 .vscode/
 
+### Logs ###
+logs/
+
 ### Project notes ###
 PROGRESS.md
