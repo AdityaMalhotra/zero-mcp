@@ -1,6 +1,6 @@
 package com.aditya.zeromcp.auth;
 
-import com.aditya.zeromcp.config.ZeroMcpProperties.Auth;
+import com.aditya.zeromcp.config.Auth;
 import org.junit.jupiter.api.Test;
 
 import java.net.URI;

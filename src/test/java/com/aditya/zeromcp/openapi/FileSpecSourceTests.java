@@ -1,6 +1,6 @@
 package com.aditya.zeromcp.openapi;
 
-import com.aditya.zeromcp.config.ZeroMcpProperties.App;
+import com.aditya.zeromcp.config.App;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 

@@ -1,7 +1,7 @@
 package com.aditya.zeromcp.openapi;
 
 import com.aditya.zeromcp.auth.Authenticator;
-import com.aditya.zeromcp.config.ZeroMcpProperties;
+import com.aditya.zeromcp.config.App;
 import org.springframework.stereotype.Component;
 
 import java.io.IOException;
@@ -27,7 +27,7 @@ class HttpSpecSource implements SpecSource {
     }
 
     @Override
-    public String read(ZeroMcpProperties.App app) {
+    public String read(App app) {
         URI spec = URI.create(app.openApiSpec());
         HttpRequest.Builder request = HttpRequest.newBuilder(spec).timeout(Duration.ofSeconds(30));
         // The key belongs to the wrapped API, so it is never sent to a spec hosted elsewhere.

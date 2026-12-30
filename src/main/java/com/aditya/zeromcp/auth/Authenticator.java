@@ -1,6 +1,6 @@
 package com.aditya.zeromcp.auth;
 
-import com.aditya.zeromcp.config.ZeroMcpProperties;
+import com.aditya.zeromcp.config.Auth;
 
 import java.net.http.HttpRequest;
 
@@ -10,7 +10,7 @@ public interface Authenticator {
     void apply(HttpRequest.Builder request);
 
     /** Picks the implementation for the configured type. {@code auth} is null for open APIs. */
-    static Authenticator from(ZeroMcpProperties.Auth auth) {
+    static Authenticator from(Auth auth) {
         if (auth == null) {
             return request -> {
             };

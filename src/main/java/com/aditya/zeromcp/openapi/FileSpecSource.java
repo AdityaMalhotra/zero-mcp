@@ -1,6 +1,6 @@
 package com.aditya.zeromcp.openapi;
 
-import com.aditya.zeromcp.config.ZeroMcpProperties;
+import com.aditya.zeromcp.config.App;
 import org.springframework.stereotype.Component;
 
 import java.io.IOException;
@@ -17,7 +17,7 @@ class FileSpecSource implements SpecSource {
     }
 
     @Override
-    public String read(ZeroMcpProperties.App app) {
+    public String read(App app) {
         String location = app.openApiSpec();
         try {
             return Files.readString(Path.of(location));

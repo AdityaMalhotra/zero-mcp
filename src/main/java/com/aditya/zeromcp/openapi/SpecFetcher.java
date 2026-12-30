@@ -1,6 +1,6 @@
 package com.aditya.zeromcp.openapi;
 
-import com.aditya.zeromcp.config.ZeroMcpProperties;
+import com.aditya.zeromcp.config.App;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
@@ -15,7 +15,7 @@ public class SpecFetcher {
         this.sources = sources;
     }
 
-    public String fetch(ZeroMcpProperties.App app) {
+    public String fetch(App app) {
         return sources.stream()
                 .filter(source -> source.supports(app.openApiSpec()))
                 .findFirst()
